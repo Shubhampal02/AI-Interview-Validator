@@ -1,0 +1,28 @@
+{
+    "companyId": "dab7bfe6-a37c-4a93-8a0b-de82d6bcb640",
+    "prefix": "",
+    "draft": {
+        "title": "Python Developer",
+        "role": "Python Developer",
+        "duration": 30,
+        "experience_level": "1- years",
+        "interviewCategory": "technical",
+        "seniority": "Senior",
+        "interviewerOverlay": "",
+        "question_mode": "DIRECT",
+        "visibility": "PUBLIC",
+        "programIds": [],
+        "departmentIds": [],
+        "interview_round": [
+            {
+                "id": "0567023e-4a67-4b46-af99-0135e085f3f8",
+                "title": "Technical Interview",
+                "code": "technical"
+            }
+        ],
+        "feedbackType": "ASK",
+        "aiAvatar": "https://aceint-website.s3.ap-south-1.amazonaws.com/avatar/AceitnAvatarMale.png",
+        "aiVoice": "098fb15d-2597-4186-8b74-25340050b6e7",
+        "org_type": "institute"
+    }
+}
